@@ -4,7 +4,9 @@ Bienvenue sur la page du wiki qui servira à accueillir toutes les vidéos/photo
 
 Les circonstances de développement de ce Tfe se sont révélées assez particulières, n'ayant pas assez de place dans ma chambre, j'ai été contraint de trouver un endroit pouvant accueillir mon ordinateur et mon Piano. 
 
-J'ai donc établi mon espace de travail dans mon garage, on dit qu'il faut toujours séparer l'espace de vie de l'espace de travail, eh ben voilà chose faite. 
+J'ai donc établi mon espace de travail dans mon garage on la lumière du jour ne pénètre pas et ou mon téléphone sert de fournisseur d'accès à internet puisque le wifi domestique ne vient pas jusqu'ici.
+
+On dit qu'il faut toujours séparer l'espace de vie de l'espace de travail, eh ben voilà chose faite. 
 
 (Merci Maman pour les photos)
 
@@ -53,13 +55,27 @@ Sur la démo unity, on peut à la fin de l'enregistrement, enregistrer directeme
 
 ### Enregistrement via importation sur le site web 
 
+
+
 On peut aussi si on le souhaite utiliser le fichier midi pour importer manuellement la chanson sur la page dédiée du site web 
+
+
 
 <img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/bf09711f-e447-4fb8-97e8-34fc49460319" />
 
-cette façon de faire permet plus de contrôle puisqu'on peut prévisualiser la chanson 
+
+
+Cette façon de faire permet plus de contrôle puisqu'on peut prévisualiser la chanson 
+
+
 
 <img width="1100" height="400" alt="image" src="https://github.com/user-attachments/assets/b2734c1a-4fe7-42d3-9a2f-68ab8e8626f7" />
+
+### Chansons disponible au jeu 
+
+Une fois les chansons importées, elles seront disponible pour les autres mode de jeu
+
+<img width="937" height="495" alt="image" src="https://github.com/user-attachments/assets/41fdc55b-d007-40e3-b73f-72ce4a83e431" />
 
 
 # Mode Jeu 
