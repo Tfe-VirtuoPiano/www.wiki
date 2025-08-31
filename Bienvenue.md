@@ -3,5 +3,7 @@ Bienvenue sur la page du wiki qui servira à accueillir toutes les vidéos/photo
 
 
 # Mode composition 
-# Mode composition 
-# Mode composition 
+# Mode Jeu 
+# Mode Apprentissage 
+# Partie Réalité virtuelle 
+# Site web 
