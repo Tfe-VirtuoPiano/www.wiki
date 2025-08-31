@@ -37,6 +37,12 @@ Me voilà en train de jouer et d'enregistrer une parte d'un morceau de Sofiane p
 
 <img width="2538" alt="Ecran" src="https://github.com/user-attachments/assets/42700dcc-2c2b-4ffb-90c0-b6d156c807b4" />
 
+### Export du fichier 
+
+Voici le midi qui est sorti de cette session d'enregistrement démo
+
+[Fichier Midi](https://drive.google.com/file/d/1Kkpag061ZxNqEqGB7NciU_lKShdaHr-5/view?usp=sharing)
+
 # Mode Jeu 
 # Mode Apprentissage 
 # Partie Réalité virtuelle 
