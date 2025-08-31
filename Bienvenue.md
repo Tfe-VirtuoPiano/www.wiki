@@ -101,10 +101,29 @@ Concernant cette partie du TFE voici les objectifs qui ont été atteints :
 - **Suivi des mains**
 - **Calibration du clavier physique**
 
-### Authentification fonctionnelle 
+### Authentification 
 
 J'ai un formulaire de connexion qui permet via une api de s'authentifier au près du site web 
-L'interface est 
+L'interface est "cliquable" via les mains de l'utilisateur, de loin via un RayCast mais aussi de près grâce au toucher
+Les input de texte font apparaître un clavier de saisie virtuel qui réagit au toucher 
+
+[Video]()
+
+### Placage des ancres et calibration d'un clavier 
+
+Pour pouvoir placer le clavier de jeu par dessus le clavier réel de piano, l'utilisateur doit placer deux ancres aux extrémités
+du clavier réel. 
+
+Le clavier est ensuite placé et persisté en interpolant la position des deux ancres. 
+
+Pour le moment c'est un objet quelconque qui est placé, mais dans la version finale, ça sera un clavier stylisé et transparent qui laissera les touches réelles visibles. Il y aura aussi des paramètres pour permettre une gestion plus fine du clavier si la position n'est pas exactement superposé au clavier réel (hauteur, gauche-droite, nombre de touches, etc ...)
+
+### Prototype de menu du jeu 
+
+La dernier élément intégré a cette séquence d'évènements est l'apparition du prototype du menu du jeu, avec le quel on peut aussi intéragir 
+
+
+
 
 
 # Site web 
