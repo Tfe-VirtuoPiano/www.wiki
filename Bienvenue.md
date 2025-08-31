@@ -80,5 +80,20 @@ Une fois les chansons importées, elles seront disponible pour les autres mode d
 
 # Mode Jeu 
 # Mode Apprentissage 
+
+
 # Partie Réalité virtuelle 
+
+Comme vous avez pu le remarquer, les démos présentées jusqu'ici se passent dans un environnent 3d, ce qui est déjà bien, mais les différents modules manquent cruellement d'intégration avec un espace en réalité mixte.
+
+En effet, au moment ou j'écris ces lignes je n'ai pas réussi à appréhender correctement tout les aspects concernant la Réalité virtuelle.
+Cette technologie et toutes ces ramifications sont à l'heure actuelle encore relativement opaques pour moi.
+Je sens malgré tout que je l'objectif touche du doigt et que je ne suis pas loin du but. 
+
+Concernant cette partie du TFE voici les objectifs qui ont été atteints : 
+
+### Toutes les dépendances techniques sont implémentées 
+[cfr Cahier des charges](https://docs.google.com/document/d/1GDbSacdepJEOklj0wwEAS3M6s7CGyYghPAHPshr6oz8/edit?tab=t.0#heading=h.eb92ebn0y5y3)
+
+
 # Site web 
