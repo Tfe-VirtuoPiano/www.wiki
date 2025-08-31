@@ -93,7 +93,18 @@ Je sens malgré tout que je l'objectif touche du doigt et que je ne suis pas loi
 Concernant cette partie du TFE voici les objectifs qui ont été atteints : 
 
 ### Toutes les dépendances techniques sont implémentées 
-[cfr Cahier des charges](https://docs.google.com/document/d/1GDbSacdepJEOklj0wwEAS3M6s7CGyYghPAHPshr6oz8/edit?tab=t.0#heading=h.eb92ebn0y5y3)
+[cfr Cahier des charges](https://docs.google.com/document/d/1GDbSacdepJEOklj0wwEAS3M6s7CGyYghPAHPshr6oz8/edit?usp=sharing)
+
+- **Rig XR et calibration de l’environnement**
+- **Passthrough**
+- **Utiliser les mains comme contrôleur**
+- **Suivi des mains**
+- **Calibration du clavier physique**
+
+### Authentification fonctionnelle 
+
+J'ai un formulaire de connexion qui permet via une api de s'authentifier au près du site web 
+L'interface est 
 
 
 # Site web 
