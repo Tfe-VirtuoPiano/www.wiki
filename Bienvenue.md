@@ -2,16 +2,40 @@ Bienvenue sur la page du wiki qui servira à accueillir toutes les vidéos/photo
 
 # Espace de travail 
 
+Les circonstances de développement de ce Tfe se sont révélées assez particulières, n'ayant pas assez de place dans ma chambre, j'ai été contraint de trouver un endroit pouvant accueillir mon ordinateur et mon Piano. 
+
+J'ai donc établi mon espace de travail dans mon garage, on dit qu'il faut toujours séparer l'espace de vie de l'espace de travail, eh ben voilà chose faite. 
+
+(Merci Maman pour les photos)
+
+<img src="https://github.com/user-attachments/assets/9bbe3b34-f95f-425e-9385-ed89e6b422c7" width="400"/>
+<img src="https://github.com/user-attachments/assets/8e40859d-8736-4da5-9c33-50fc6a0d54f5" width="700"/>
+<img src="https://github.com/user-attachments/assets/f2670cad-4190-470b-9c57-df349401f99c" width="700"/>
+<img src="https://github.com/user-attachments/assets/5a98b86b-8808-4fbd-8e7b-285fad6596f5" width="400"/>
+
+
+
 # Mode composition 
 
-Bref état des lieux, le mode démo permet de s'enregistrer en train de jouer un morceau de piano avec un retour visuel sympathique et colorée sur l'interface de jeu. 
+Bref état des lieux, la démo du mode composition permet de s'enregistrer en train de jouer un morceau de piano avec un retour visuel sympathique et colorée sur l'interface de jeu. 
 
 A la fin de l'enregistrement l'application a enregistré toutes les notes jouées dans le format midi.
+
 Avec ce fichier on peut : 
 - soit l'exporter à la main puis utiliser la feature d'importation du site web pour l'enregistrer en base de données
 - soit utiliser la feature dans unity directement qui appelle une api du backend et qui enregistre la musique en base de données également 
 
-## Enrengistrement 
+## Vidéo d'enrengistrement 
+
+Me voilà en train de jouer et d'enregistrer une parte d'un morceau de Sofiane pamart, veuillez excuser la qualité du son/vidéo, je n'ai pas le meilleur téléphone du monde et l'acoustique dans un garage n'est pas la meilleure non plus.
+
+ 
+### Vidéo dans mon garage
+[Vidéo Démo](https://drive.google.com/file/d/1Vw9TE0stf6Jjs_IamEcaKORxsrlYnme8/view?usp=sharing)
+### Retour visuel in game (Vidéo + photo) 
+[Vidéo Démo](https://drive.google.com/file/d/1JSounWLdbeYzuS7mDF8i4cQa0N5hFKLq/view?usp=sharing)
+
+<img width="2538" alt="Ecran" src="https://github.com/user-attachments/assets/42700dcc-2c2b-4ffb-90c0-b6d156c807b4" />
 
 # Mode Jeu 
 # Mode Apprentissage 
