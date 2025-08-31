@@ -37,11 +37,30 @@ Me voilà en train de jouer et d'enregistrer une parte d'un morceau de Sofiane p
 
 <img width="2538" alt="Ecran" src="https://github.com/user-attachments/assets/42700dcc-2c2b-4ffb-90c0-b6d156c807b4" />
 
-### Export du fichier 
+## Export du fichier 
 
 Voici le midi qui est sorti de cette session d'enregistrement démo
 
 [Fichier Midi](https://drive.google.com/file/d/1Kkpag061ZxNqEqGB7NciU_lKShdaHr-5/view?usp=sharing)
+
+### Enregistrement via api 
+
+Sur la démo unity, on peut à la fin de l'enregistrement, enregistrer directement le morceau via une api en remplissant les champs nécessaires via une interface dédiée 
+
+<img width="400" height="450" alt="image" src="https://github.com/user-attachments/assets/696c2b64-a123-424f-9804-b0b3190b80aa" />
+<img width="700" height="300" alt="image" src="https://github.com/user-attachments/assets/8343df31-2074-4045-b94f-19206e54eb87" />
+
+
+### Enregistrement via importation sur le site web 
+
+On peut aussi si on le souhaite utiliser le fichier midi pour importer manuellement la chanson sur la page dédiée du site web 
+
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/bf09711f-e447-4fb8-97e8-34fc49460319" />
+
+cette façon de faire permet plus de contrôle puisqu'on peut prévisualiser la chanson 
+
+<img width="1100" height="400" alt="image" src="https://github.com/user-attachments/assets/b2734c1a-4fe7-42d3-9a2f-68ab8e8626f7" />
+
 
 # Mode Jeu 
 # Mode Apprentissage 
