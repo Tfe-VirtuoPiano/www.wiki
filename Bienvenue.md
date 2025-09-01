@@ -250,4 +250,9 @@ La dernier élément intégré a cette séquence d'évènements est l'apparition
 
 # Site web 
 
-Je vous invite à aller voir par vous mêmes, vous pouvez vous connecter avec mon compte 
+Je vous invite à aller voir par vous mêmes, vous pouvez vous connecter avec mon compte : 
+- mail : **ldevroye1@gmail.com**
+- mot de passe : **Lilian123** 
+- lien : **[Virtuo piano](https://virtuo-piano.vercel.app/auth/login)**
+
+Soyez curieux, baladez-vous, 
