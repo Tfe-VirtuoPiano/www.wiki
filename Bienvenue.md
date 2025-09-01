@@ -183,13 +183,15 @@ Voici le contrôleur principal du mode qui permet toutes les fonctionnalités de
 
 ## Interface de jeu
 
-<img width="1079" height="493" alt="image" src="https://github.com/user-attachments/assets/0becf70c-a4a3-4709-9b14-76659c30f30f" />
-<img width="1087" height="493" alt="image" src="https://github.com/user-attachments/assets/13313440-b5c9-455d-85ea-5f0f261277c1" />
+<img width="1079" height="400" alt="image" src="https://github.com/user-attachments/assets/0becf70c-a4a3-4709-9b14-76659c30f30f" />
+<img width="1087" height="400" alt="image" src="https://github.com/user-attachments/assets/13313440-b5c9-455d-85ea-5f0f261277c1" />
 
 ## Vidéos démo 
 
 [Vidéo interface main droite](https://drive.google.com/file/d/1hNrnV4UD2Q5j8fHKJ8US34Wrjzf_aUKP/view?usp=sharing)
+
 [Vidéo interface main gauche](https://drive.google.com/file/d/1wPtRjEhvfUVXh0DYRiOOpj61QAgiUJWe/view?usp=sharing)
+
 [Vidéo interface deux mains](https://drive.google.com/file/d/1EIcaHz2MAxIK1cZBHOGo0aRVXl9ayTdl/view?usp=sharing)
 
 [Vidéo garage deux mains](https://drive.google.com/file/d/1f6IADtIDLCVs0Mif-Ix9KqxYyV6QVDbK/view?usp=sharing)
@@ -198,7 +200,7 @@ Voici le contrôleur principal du mode qui permet toutes les fonctionnalités de
 
 Voilà les sessions effectuées pendant la démo 
 
-<img width="1355" height="377" alt="image" src="https://github.com/user-attachments/assets/1c3283c6-3d9f-4f48-ad2c-ae550714fd30" />
+<img width="1155" height="200" alt="image" src="https://github.com/user-attachments/assets/1c3283c6-3d9f-4f48-ad2c-ae550714fd30" />
 
 
 # Partie Réalité virtuelle 
@@ -226,7 +228,7 @@ J'ai un formulaire de connexion qui permet via une api de s'authentifier au prè
 L'interface est "cliquable" via les mains de l'utilisateur, de loin via un RayCast mais aussi de près grâce au toucher
 Les input de texte font apparaître un clavier de saisie virtuel qui réagit au toucher 
 
-[Video]()
+[Vidéo Garage](https://drive.google.com/file/d/1ZzytWEPWRyd1zsVpXCjrP544ZUdpZLBF/view?usp=sharing)
 
 ### Placage des ancres et calibration d'un clavier 
 
@@ -237,12 +239,15 @@ Le clavier est ensuite placé et persisté en interpolant la position des deux a
 
 Pour le moment c'est un objet quelconque qui est placé, mais dans la version finale, ça sera un clavier stylisé et transparent qui laissera les touches réelles visibles. Il y aura aussi des paramètres pour permettre une gestion plus fine du clavier si la position n'est pas exactement superposé au clavier réel (hauteur, gauche-droite, nombre de touches, etc ...)
 
+[Vidéo garage](https://drive.google.com/file/d/1WcfNDgtXAjZFd3djANthUesmxkT9t1V9/view?usp=sharing)
+
 ### Prototype de menu du jeu 
 
 La dernier élément intégré a cette séquence d'évènements est l'apparition du prototype du menu du jeu, avec le quel on peut aussi intéragir 
 
-
-
+[Vidéo garage](https://drive.google.com/file/d/1j1gts2mHFp33Xu2zOzWAun0ITMkScsNN/view?usp=sharing)
 
 
 # Site web 
+
+Je vous invite à aller voir par vous mêmes, vous pouvez vous connecter avec mon compte 
