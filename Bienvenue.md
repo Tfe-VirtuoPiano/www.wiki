@@ -15,6 +15,13 @@ On dit qu'il faut toujours séparer l'espace de vie de l'espace de travail, eh b
 <img src="https://github.com/user-attachments/assets/f2670cad-4190-470b-9c57-df349401f99c" width="700"/>
 <img src="https://github.com/user-attachments/assets/5a98b86b-8808-4fbd-8e7b-285fad6596f5" width="400"/>
 
+
+# Commun à tout les modes 
+
+Pour tout les modes de jeu excepté la partie VR, la connexion au backend est lancé automatiquement au début d’exécution du programme avec mes
+identifiants
+Je stocke ainsi mon token et mon userId pour les futurs interactions avec le backend dans les différentes séquences de jeu  
+
 <img width="456" height="286" alt="image" src="https://github.com/user-attachments/assets/21caf76f-92db-49cf-8967-64cb66ae71b2" />
 
 
