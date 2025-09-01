@@ -255,4 +255,4 @@ Je vous invite à aller voir par vous mêmes, vous pouvez vous connecter avec mo
 - mot de passe : **Lilian123** 
 - lien : **[Virtuo piano](https://virtuo-piano.vercel.app/auth/login)**
 
-Soyez curieux, baladez-vous, 
+Soyez curieux, baladez-vous, cliquez partout,..
