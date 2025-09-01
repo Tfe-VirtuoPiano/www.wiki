@@ -76,7 +76,7 @@ Cette façon de faire permet plus de contrôle puisqu'on peut prévisualiser la 
 
 Une fois les chansons importées, elles seront disponible pour les autres mode de jeu
 
-<img width="937" height="495" alt="image" src="https://github.com/user-attachments/assets/41fdc55b-d007-40e3-b73f-72ce4a83e431" />
+<img width="600" height="380" alt="image" src="https://github.com/user-attachments/assets/41fdc55b-d007-40e3-b73f-72ce4a83e431" />
 
 
 # Mode Jeu 
@@ -100,19 +100,46 @@ A la fin du morceau, une api est appelée pour enregistrer cette session de jeu 
 Pour cette démo et celle d'après je vais importer un morceau de type gamme via le site web 
 
 <img width="300" height="350" alt="image" src="https://github.com/user-attachments/assets/a911b6a6-aac9-4617-a8fc-afdd48475b4d" />
-<img width="2246" height="767" alt="image" src="https://github.com/user-attachments/assets/05e3eb0d-3758-4bbf-b841-83ec6f011d41" />
+<img width="700" height="270" alt="image" src="https://github.com/user-attachments/assets/05e3eb0d-3758-4bbf-b841-83ec6f011d41" />
 
 ## Sélection du morceau                                      
 
-<img width="775" height="1070" alt="image" src="https://github.com/user-attachments/assets/13a572f4-aef1-468c-a1ab-8c4c13bf4fa5" />
-<img width="976" height="183" alt="image" src="https://github.com/user-attachments/assets/adca031d-025f-4b5a-9a05-d5d2254a63a1" />
+Sur unity, j'ai une interface qui me permet via une api, de charger toutes les chansons disponibles au jeu depuis la base de données et d'en sélectionner une pour pouvoir la jouer 
+
+<img width="500" height="600" alt="image" src="https://github.com/user-attachments/assets/13a572f4-aef1-468c-a1ab-8c4c13bf4fa5" />
+
+- **Résultat de l'appel api**
+<img width="450" height="100" alt="image" src="https://github.com/user-attachments/assets/adca031d-025f-4b5a-9a05-d5d2254a63a1" />
 
 
 ## Session de jeu 
-<img width="818" height="817" alt="image" src="https://github.com/user-attachments/assets/00011655-6f3d-4732-b61f-06e2e7c2851d" />
+
+Voici le contrôleur principal de la session de jeu, il me permet de démarrer d'avoir une vue d'ensemble sur la session en cours, j'y ai des raccourcis pour : 
+- **Démarrer la session**
+- **Mettre la session en pause**
+- **Recommencer la session**
+- **Raccourcis d'autres menus**
+- **Voir les scores en temps réel**
+- **Voir la chanson qui va être jouée**
+- **etc...*
+
+
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/00011655-6f3d-4732-b61f-06e2e7c2851d" />
+
+**Sauvegarde automatique du score en base de données à la fin de la chanson** 
+
 <img width="398" height="78" alt="image" src="https://github.com/user-attachments/assets/3c427d77-0a70-4892-9b5a-fff5f3c8b6fc" />
 
+**Interface de jeu**
+
 <img width="1929" height="934" alt="image" src="https://github.com/user-attachments/assets/29f3c2bd-20a9-455b-8c5f-1fdc1b76ad5d" />
+
+
+## Vidéo démo
+
+[Vidéo interface](https://drive.google.com/file/d/1wIi61t-U_DOIwNfK6MeMEafglHKRDCCC/view?usp=sharing)
+
+[Vidéo Garage]()
 
 ## Retour sur le site pour voir l'historique se mettre à jour
 <img width="734" height="386" alt="image" src="https://github.com/user-attachments/assets/3d0ea637-8b52-4200-9a42-2f479308b91e" />
