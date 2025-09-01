@@ -171,13 +171,34 @@ Ici, l'enregistrement en base de données est manuel, laissant la possibilité d
 
 Même système que pour le mode jeu, on charge les musiques via api, et on choisit dans une interface dédiée
 
-<img width="801" height="1039" alt="image" src="https://github.com/user-attachments/assets/081900b6-bc5c-464e-bffd-60c7e36de81f" />
-<img width="807" height="1074" alt="image" src="https://github.com/user-attachments/assets/83e45bf5-8353-433f-9bad-c4dd4cbe325e" />
-<img width="628" height="557" alt="image" src="https://github.com/user-attachments/assets/e090aa82-c3ee-41bc-804f-fd1cb2efd08a" />
+## Session D'apprentissage
+
+Voici le contrôleur principal du mode qui permet toutes les fonctionnalités de contrôle que j'ai cité plus haut 
+
+<img width="601" height="779" alt="image" src="https://github.com/user-attachments/assets/081900b6-bc5c-464e-bffd-60c7e36de81f" />
+
+**Retour de l'api après enregistrement manuel**
+
 <img width="763" height="40" alt="image" src="https://github.com/user-attachments/assets/3d39b7e4-6549-4e16-9973-9c1cd4748af2" />
-<img width="2155" height="377" alt="image" src="https://github.com/user-attachments/assets/1c3283c6-3d9f-4f48-ad2c-ae550714fd30" />
-<img width="1679" height="646" alt="image" src="https://github.com/user-attachments/assets/0becf70c-a4a3-4709-9b14-76659c30f30f" />
-<img width="1687" height="593" alt="image" src="https://github.com/user-attachments/assets/13313440-b5c9-455d-85ea-5f0f261277c1" />
+
+## Interface de jeu
+
+<img width="1079" height="493" alt="image" src="https://github.com/user-attachments/assets/0becf70c-a4a3-4709-9b14-76659c30f30f" />
+<img width="1087" height="493" alt="image" src="https://github.com/user-attachments/assets/13313440-b5c9-455d-85ea-5f0f261277c1" />
+
+## Vidéos démo 
+
+[Vidéo interface main droite](https://drive.google.com/file/d/1hNrnV4UD2Q5j8fHKJ8US34Wrjzf_aUKP/view?usp=sharing)
+[Vidéo interface main gauche](https://drive.google.com/file/d/1wPtRjEhvfUVXh0DYRiOOpj61QAgiUJWe/view?usp=sharing)
+[Vidéo interface deux mains](https://drive.google.com/file/d/1EIcaHz2MAxIK1cZBHOGo0aRVXl9ayTdl/view?usp=sharing)
+
+[Vidéo garage deux mains](https://drive.google.com/file/d/1f6IADtIDLCVs0Mif-Ix9KqxYyV6QVDbK/view?usp=sharing)
+
+## Retour sur le site web 
+
+Voilà les sessions effectuées pendant la démo 
+
+<img width="1355" height="377" alt="image" src="https://github.com/user-attachments/assets/1c3283c6-3d9f-4f48-ad2c-ae550714fd30" />
 
 
 # Partie Réalité virtuelle 
