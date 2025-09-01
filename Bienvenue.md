@@ -15,6 +15,7 @@ On dit qu'il faut toujours séparer l'espace de vie de l'espace de travail, eh b
 <img src="https://github.com/user-attachments/assets/f2670cad-4190-470b-9c57-df349401f99c" width="700"/>
 <img src="https://github.com/user-attachments/assets/5a98b86b-8808-4fbd-8e7b-285fad6596f5" width="400"/>
 
+<img width="456" height="286" alt="image" src="https://github.com/user-attachments/assets/21caf76f-92db-49cf-8967-64cb66ae71b2" />
 
 
 # Mode composition 
@@ -79,7 +80,52 @@ Une fois les chansons importées, elles seront disponible pour les autres mode d
 
 
 # Mode Jeu 
+
+Bref état des lieux, le mode de jeu me permet de jouer toutes les musiques disponibles, c'est à dire les morceaux publique de la librairie de jeu, ainsi que les musiques importées / composées. 
+
+Les morceaux sont jouées sur un clavier dans un espace 3d avec les notes du morceaux défilant sans interruption
+un retour visuel est donné pour la touche de piano pressée ainsi que pour la note jouée (la note devient verte)
+
+Après avoir choisi le morceau, les notes vont défiler au tempo de la musique en question, et trois métrique vont être collectées : 
+- le score, qui va être incrémenté à chaque bonne note jouée avec des points
+- le multiplicateur, qui va lui aussi être incrémenté à chaque bonne note jouée et qui va avoir un impact sur la quantité de points ajouté au score
+- le combo, qui est juste une métrique informative 
+
+Le combo et le multiplicateur sont remis à leur valeur par défaut quand une mauvaise note est jouée
+
+A la fin du morceau, une api est appelée pour enregistrer cette session de jeu dans la base de de données
+
+## Import du morceau 
+
+Pour cette démo et celle d'après je vais importer un morceau de type gamme via le site web 
+
+<img width="300" height="350" alt="image" src="https://github.com/user-attachments/assets/a911b6a6-aac9-4617-a8fc-afdd48475b4d" />
+<img width="2246" height="767" alt="image" src="https://github.com/user-attachments/assets/05e3eb0d-3758-4bbf-b841-83ec6f011d41" />
+
+## Sélection du morceau                                      
+
+<img width="775" height="1070" alt="image" src="https://github.com/user-attachments/assets/13a572f4-aef1-468c-a1ab-8c4c13bf4fa5" />
+<img width="976" height="183" alt="image" src="https://github.com/user-attachments/assets/adca031d-025f-4b5a-9a05-d5d2254a63a1" />
+
+
+## Session de jeu 
+<img width="818" height="817" alt="image" src="https://github.com/user-attachments/assets/00011655-6f3d-4732-b61f-06e2e7c2851d" />
+<img width="398" height="78" alt="image" src="https://github.com/user-attachments/assets/3c427d77-0a70-4892-9b5a-fff5f3c8b6fc" />
+
+<img width="1929" height="934" alt="image" src="https://github.com/user-attachments/assets/29f3c2bd-20a9-455b-8c5f-1fdc1b76ad5d" />
+
+## Retour sur le site pour voir l'historique se mettre à jour
+<img width="734" height="386" alt="image" src="https://github.com/user-attachments/assets/3d0ea637-8b52-4200-9a42-2f479308b91e" />
+
+
 # Mode Apprentissage 
+<img width="801" height="1039" alt="image" src="https://github.com/user-attachments/assets/081900b6-bc5c-464e-bffd-60c7e36de81f" />
+<img width="807" height="1074" alt="image" src="https://github.com/user-attachments/assets/83e45bf5-8353-433f-9bad-c4dd4cbe325e" />
+<img width="628" height="557" alt="image" src="https://github.com/user-attachments/assets/e090aa82-c3ee-41bc-804f-fd1cb2efd08a" />
+<img width="763" height="40" alt="image" src="https://github.com/user-attachments/assets/3d39b7e4-6549-4e16-9973-9c1cd4748af2" />
+<img width="2155" height="377" alt="image" src="https://github.com/user-attachments/assets/1c3283c6-3d9f-4f48-ad2c-ae550714fd30" />
+<img width="1679" height="646" alt="image" src="https://github.com/user-attachments/assets/0becf70c-a4a3-4709-9b14-76659c30f30f" />
+<img width="1687" height="593" alt="image" src="https://github.com/user-attachments/assets/13313440-b5c9-455d-85ea-5f0f261277c1" />
 
 
 # Partie Réalité virtuelle 
