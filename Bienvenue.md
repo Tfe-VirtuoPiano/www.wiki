@@ -8,7 +8,7 @@ J'ai donc établi mon espace de travail dans mon garage on la lumière du jour n
 
 On dit qu'il faut toujours séparer l'espace de vie de l'espace de travail, eh ben voilà chose faite. 
 
-(Merci Maman pour les photos)
+(Merci Maman pour les photos :heart: )
 
 <img src="https://github.com/user-attachments/assets/9bbe3b34-f95f-425e-9385-ed89e6b422c7" width="400"/>
 <img src="https://github.com/user-attachments/assets/8e40859d-8736-4da5-9c33-50fc6a0d54f5" width="700"/>
