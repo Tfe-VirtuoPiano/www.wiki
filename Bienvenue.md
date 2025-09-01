@@ -135,17 +135,42 @@ Voici le contrôleur principal de la session de jeu, il me permet de démarrer d
 <img width="1929" height="634" alt="image" src="https://github.com/user-attachments/assets/29f3c2bd-20a9-455b-8c5f-1fdc1b76ad5d" />
 
 
-## Vidéo démo
+## Vidéos démo
 
 [Vidéo interface](https://drive.google.com/file/d/1wIi61t-U_DOIwNfK6MeMEafglHKRDCCC/view?usp=sharing)
 
-[Vidéo Garage]()
+[Vidéo Garage](https://drive.google.com/file/d/1f5o7RGgymyiFhqWxqITi4uLR4fFfEhiD/view?usp=sharing)
 
 ## Retour sur le site pour voir l'historique se mettre à jour
-<img width="734" height="386" alt="image" src="https://github.com/user-attachments/assets/3d0ea637-8b52-4200-9a42-2f479308b91e" />
+
+<img width="534" height="286" alt="image" src="https://github.com/user-attachments/assets/3d0ea637-8b52-4200-9a42-2f479308b91e" />
 
 
 # Mode Apprentissage 
+
+Le mode apprentissage ressemble a première vue beaucoup au mode jeu, mais excepté la ressemblance au niveau de l'interface, la séquence de jeu et tout autre. 
+
+Les notes dans le mode apprentissage s'arrêteront de défiler tant qu'elles ne sont pas jouées, permettant ainsi d'avancer au rythme de celui qui joue. 
+
+Trois métriques sont récoltées dans ce mode ci : 
+- **Le nombre de notes correctes** : notes jouées au bon moment au bon endroit 
+- **Le nombre de mauvaises notes** : notes jouées trop tôt, notes en dehors de la partition etc ...
+- **Le nombre de notes manquées** : ce sont les notes qui se sont arrêtées trop longtemps sans qu'elles ne soient jouées 
+
+Ces trois métriques vont servir au site web pour attribuer une note de performance et une note de précision 
+
+En plus de ça, ce mode admet plus de contrôle sur la session, voici les paramètres qu'on peut influencer : 
+- **Le tempo de la chanson => +/- rapide** 
+- **On peut faire boucler la chanson sur plusieurs mesures pour pouvoir s'entraîner sur une partie particulière**
+- **On peut choisir la main avec la quelle on veut jouer (gauche/droite/les deux), les notes sont activées/désactivées en conséquence** 
+- **Activer ou désactiver l'arrêt du défilement des notes**
+
+Ici, l'enregistrement en base de données est manuel, laissant la possibilité d'arrêter la session uniquement quand on le souhaite 
+
+## Séléction du morceau 
+
+Même système que pour le mode jeu, on charge les musiques via api, et on choisit dans une interface dédiée
+
 <img width="801" height="1039" alt="image" src="https://github.com/user-attachments/assets/081900b6-bc5c-464e-bffd-60c7e36de81f" />
 <img width="807" height="1074" alt="image" src="https://github.com/user-attachments/assets/83e45bf5-8353-433f-9bad-c4dd4cbe325e" />
 <img width="628" height="557" alt="image" src="https://github.com/user-attachments/assets/e090aa82-c3ee-41bc-804f-fd1cb2efd08a" />
