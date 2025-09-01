@@ -132,7 +132,7 @@ Voici le contrôleur principal de la session de jeu, il me permet de démarrer d
 
 **Interface de jeu**
 
-<img width="1929" height="934" alt="image" src="https://github.com/user-attachments/assets/29f3c2bd-20a9-455b-8c5f-1fdc1b76ad5d" />
+<img width="1929" height="634" alt="image" src="https://github.com/user-attachments/assets/29f3c2bd-20a9-455b-8c5f-1fdc1b76ad5d" />
 
 
 ## Vidéo démo
